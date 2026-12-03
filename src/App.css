@@ -198,3 +198,34 @@ body {
   justify-content: center;
 }
 
+/* Mobile Fix */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  .container, .app, .main, .student-list {
+    width: 100% !important;
+    padding: 10px !important;
+    margin: 0 !important;
+  }
+
+  .student-card, .card {
+    width: 100% !important;
+    margin: 10px 0 !important;
+    flex-direction: column !important;
+  }
+
+  .search-bar, input {
+    width: 100% !important;
+  }
+
+  h1 {
+    font-size: 24px !important;
+    text-align: center;
+  }
+}
